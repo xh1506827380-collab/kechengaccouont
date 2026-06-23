@@ -1,0 +1,12 @@
+# Large data files are archived on Zenodo instead of GitHub.
+*.csv
+*.zip
+*.7z
+*.rar
+
+# Notebook/runtime artifacts
+.ipynb_checkpoints/
+__pycache__/
+
+# Office temp files
+~$*
