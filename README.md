@@ -11,12 +11,13 @@
 ├─ report/
 │  └─ 课程报告.docx
 ├─ README.md
-└─ .gitignore
+├─ .gitignore
+└─ 谢一嘉-基于机器学习的世界冰川分布变化与风险评估-Zenodo数据.zip
 ```
 
 ## 数据说明
 
-本研究使用 World Glacier Inventory (WGI) 数据。由于本地数据文件均超过 25 MB，按课程要求不直接上传至 GitHub，而应上传至 Zenodo，并在此处补充 Zenodo DOI 或下载链接。
+本研究使用 World Glacier Inventory (WGI) 数据，解压后有三个csv文件。
 
 待补充：
 
